@@ -2,8 +2,9 @@
 // "The Alarm Clock's Funniest Excuse".
 //
 // The line is the excuse itself, spoken by the clock: it did ring,
-// nine times, and every snooze was a vote it chose to respect. The
-// program writes that line to entry.txt in the output directory and
+// nine times, and every snooze was a vote — and a returning officer
+// does not overturn an election, it certifies it. The program writes
+// that line to entry.txt in the output directory and
 // reads it back, warning on stderr if it ever leaves the gate
 // (1 to 100 characters, one line) — a tight cap, so the clock keeps
 // it short, unlike its owner.
@@ -19,7 +20,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const EXCUSE =
-  "You hit snooze nine times. I didn't fail to wake you — I just respected the outcome of the vote.";
+  "Nine times you voted snooze. I didn't fail to wake you — I simply certified the election.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 const target = join(outDir, "entry.txt");
